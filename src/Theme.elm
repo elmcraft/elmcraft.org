@@ -91,9 +91,9 @@ view global toWrapperMsg model static =
                                                 , paddingXY 4 8
                                                 , Border.rounded 5
                                                 , width (px tooltipWidth)
-                                                , moveLeft (tooltipWidth - 30 - 10)
+                                                , cssStyle "position" "absolute"
+                                                , cssStyle "right" "-10px"
                                                 , Font.center
-                                                , alignRight
                                                 , moveUp 34
                                                 , inFront <|
                                                     el
